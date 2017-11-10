@@ -7,7 +7,7 @@
 <p> Ensure that your user name is on vboxsf on the host <p/>
 <pre>
 <code>
-$sudo gpasswd -a <host_user_name> vboxsf
+$sudo gpasswd -a host_user_name vboxsf
 </code>
 </pre>
 <h2>Explanation</h2>
