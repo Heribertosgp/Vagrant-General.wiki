@@ -1,7 +1,7 @@
-Welcome to the Vagrant-General wiki!
+# Welcome to the Vagrant-General wiki!
 
 You will find some useful information and best practices for this exercise.
 
-Troubleshooting:
+## Troubleshooting:
 -Failing to mount vboxsf on virtualbox
-sudo gpasswd -a altair vboxsf
+`sudo gpasswd -a username vboxsf`
